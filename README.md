@@ -1,8 +1,8 @@
 # RNASeq_ColorectalCancerOrganoids 
 
-Mini-Colon bulkRNAseq Analysis: nf-core Processing and Python Differential Expression (GSE226723)
+Mini-Colon RNA-seq Analysis: nf-core Processing and Python Differential Expression (GSE226723)
 
------
+------
 
 Paper I looked at:
 
@@ -48,7 +48,8 @@ SRA Toolkit Version: 2.10.9
 
 **Get a shell:**
 
-Log in to the Expanse portal (Open OnDemand) with ACCESS credentials and open Clusters > Expanse Shell Access. The SSH key did not work, so I used the browser shell.
+Option A: Log in to the Expanse portal (Open OnDemand) with ACCESS credentials and open Clusters > Expanse Shell Access.
+Option B: SSH from a laptop. When I was running this program, the SSH key did not work, so I used Option A.
 
 **Confirm the account and modules:**
 
